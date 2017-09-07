@@ -50,5 +50,7 @@ Development mode enabled
 Activated plugin TestRunner
 
 /data/app/bimax/flow.sh r pw9_ /usr/share/nginx/www/console tests:run
+
+/data/app/bimax/flow.sh r pw9_ /usr/share/nginx/www/console tests:run integration --options="--stop-on-error"
 ```
 
