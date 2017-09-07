@@ -41,3 +41,14 @@ $ ./console tests:run plugins/Insights/tests/Unit/Widgets.php
 $ ./console generate:test --testtype unit
 $ ./console generate:test --testtype integration
 ```
+
++ Prepare docker instance for test:
+```
+[root@VNPT-HNI-ANALYTIC-01 cBIMAX]# /data/app/bimax/flow.sh r pw9_ /usr/share/nginx/www/console development:enable
+Development mode enabled
+[root@VNPT-HNI-ANALYTIC-01 cBIMAX]# /data/app/bimax/flow.sh r pw9_ /usr/share/nginx/www/console plugin:activate TestRunner
+Activated plugin TestRunner
+
+/data/app/bimax/flow.sh r pw9_ /usr/share/nginx/www/console tests:run
+```
+
